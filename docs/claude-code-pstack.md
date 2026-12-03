@@ -168,13 +168,17 @@ Never edit, stash, reset or merge in the clone. If a step fails, stop and report
      ~/.claude/plugins/known_marketplaces.json   # expect no output
    ```
 
-6. **Run a real session.** `pclaude` is an alias, so go through an interactive shell:
+6. **Check a real session.** `pclaude` is an alias, so go through an interactive
+   shell. `/context all` lists what loaded, with no model judging the answer:
 
    ```sh
-   bash -ic 'pclaude -p "Without tools, in two lines: the path of the pstack clone, then whether a skill named poteto-mode is available (yes or no)." --model haiku'
+   bash -ic 'pclaude -p "/context all"' | grep -E 'pstack-claude/CLAUDE.md|pstack:poteto-mode'
+   claude -p "/context all" | grep -cE 'pstack:|pstack-claude/CLAUDE.md'   # expect 0
    ```
 
-   Expect `/home/<you>/.local/share/pstack-claude` and `yes`.
+   Expect two lines from `pclaude`: the context file under memory files, and
+   `pstack:poteto-mode` under skills. Plugin skills always carry the `pstack:`
+   prefix. Expect `0` from plain `claude`.
 
 7. **Report:** old and new version, the changes that matter to a Claude Code
    user, any hook or manifest change, skills or agents added or removed, and
