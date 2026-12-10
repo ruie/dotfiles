@@ -116,3 +116,7 @@ pane_scrollbars = false
 # - Paste INTO nvim from Windows: Ctrl+Shift+V (Windows Terminal doesn't answer
 #   OSC 52 read requests, so `p` pastes nvim's own register instead).
 show_agent_labels_on_pane_borders = false
+
+[theme]
+name = "catppuccin"
+auto_switch = false
