@@ -80,6 +80,16 @@ for cfg in nvim herdr/config.toml starship.toml shell.sh wezterm; do
   fi
 done
 
+# ~/.ssh must be a real directory before stow runs: if it's missing, stow
+# links the whole folder into the repo and keys/known_hosts land in git's
+# reach. A machine-local config would block the link, so move it aside —
+# ssh won't read the .bak; merge anything worth keeping into home/.ssh/config.
+mkdir -p ~/.ssh && chmod 700 ~/.ssh
+if [ -f ~/.ssh/config ] && [ ! -L ~/.ssh/config ]; then
+  step "ssh: moved machine-local ~/.ssh/config to ~/.ssh/config.bak"
+  mv ~/.ssh/config ~/.ssh/config.bak
+fi
+
 # Symlink home/ into ~ (home/.config/<x> IS ~/.config/<x>)
 step "Configs: stow home/ into ~"
 stow -R -v -d "$PWD" -t "$HOME" home

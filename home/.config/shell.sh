@@ -27,6 +27,10 @@ alias codexd="codex --dangerously-bypass-approvals-and-sandbox"
 # Same workspace over mosh: local echo hides round-trip lag on slow routes
 [ "$(hostname)" != "vps" ] && alias mvps='mosh vps -- herdr'
 
+# Same pair for the boat vps
+[ "$(hostname)" != "boat" ] && alias boat='herdr --remote boat --remote-keybindings server'
+[ "$(hostname)" != "boat" ] && alias mboat='mosh boat -- herdr'
+
 # tailscale CLI everywhere: native on the vps (apt), Windows client's CLI on
 # WSL, the GUI app's bundled CLI on macOS — no second install needed
 if ! command -v tailscale > /dev/null; then

@@ -1,3 +1,6 @@
 home/.config/nvim/pack/
 .direnv/
 result
+# only the shared config is tracked — never keys or known_hosts
+home/.ssh/*
+!home/.ssh/config
