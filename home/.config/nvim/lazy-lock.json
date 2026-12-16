@@ -1,6 +1,6 @@
 {
   "LazyVim": { "branch": "main", "commit": "855de2264b7522ee0946c75127acc2ddca674e1b" },
-  "SchemaStore.nvim": { "branch": "main", "commit": "33f83ce6bf28286dcad3283cca304c8104d04420" },
+  "SchemaStore.nvim": { "branch": "main", "commit": "064cb654c6b7557de0a93f0c9a19a73ec6c0c97d" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
   "bufferline.nvim": { "branch": "main", "commit": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3" },
   "catppuccin": { "branch": "main", "commit": "edefef779ab08ce1a4a404713e3012b0d202bd35" },
@@ -31,7 +31,7 @@
   "noice.nvim": { "branch": "main", "commit": "7bfd942445fb63089b59f97ca487d605e715f155" },
   "nui.nvim": { "branch": "main", "commit": "10fc361835c856ba4233ef5ea135b919bf3dce97" },
   "nvim-lint": { "branch": "master", "commit": "232133d6aac0863e839abd81260c37da4c03f051" },
-  "nvim-lspconfig": { "branch": "master", "commit": "12d2657589e5702400c5273a0c9754789c7b2d92" },
+  "nvim-lspconfig": { "branch": "master", "commit": "4a70d93bc331b7f6625072a3a688b3c2fffe0189" },
   "nvim-treesitter": { "branch": "main", "commit": "194492ac65136f5ad94e1815624cc8c2c59851c1" },
   "nvim-treesitter-textobjects": { "branch": "main", "commit": "5c7b0263797dfd1bd6202f2b219f3b53a80b2187" },
   "nvim-ts-autotag": { "branch": "main", "commit": "dbecc3dacf47cfb6a68c444fc2243034986a61ee" },
@@ -49,7 +49,7 @@
   "vim-dadbod-completion": { "branch": "master", "commit": "8c65c6b02e8434e5360fc78097e489c05e899697" },
   "vim-dadbod-ui": { "branch": "master", "commit": "0295f0360f9f6eace055a4897e1b288ac1a6722d" },
   "vim-tmux-navigator": { "branch": "master", "commit": "fb217852efb294a50a10507fc8d53709696b6e23" },
-  "vimtex": { "branch": "master", "commit": "6a46014652b57e62b7b40417ccd1f3214496d0c8" },
+  "vimtex": { "branch": "master", "commit": "fe5f36bf024b12388c70b1027a75568d3b763146" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "yanky.nvim": { "branch": "main", "commit": "edcbe0f6d693b9e7860626094f886a2d79cfe63b" }
 }
